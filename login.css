@@ -1,0 +1,75 @@
+/* LOGIN PAGE ONLY */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #10097a;
+}
+
+/* Center the login box */
+.login-container {
+    width: 360px;
+    margin: 120px auto;
+    padding: 30px;
+    background-color: #a2c3d4;
+    border-radius: 6px;
+    box-shadow: 0 0 12px rgba(249, 246, 246, 0.15);
+}
+
+/* Heading */
+.login-container h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #120101;
+}
+
+/* Labels */
+.login-container label {
+    display: block;
+    margin-top: 15px;
+    font-size: 14px;
+    color: #333;
+}
+
+/* Inputs */
+.login-container input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 6px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+/* Button */
+.login-container button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 25px;
+    background-color: #000;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+/* Button hover effect */
+.login-container button:hover {
+    background-color: #333;
+}
+
+/* Small note text */
+.login-note {
+    text-align: center;
+    font-size: 12px;
+    margin-top: 18px;
+    color: #666;
+}
+.login-container select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 6px;
+    border: 1px solid #f9f6f6;
+    border-radius: 4px;
+    font-size: 14px;
+}
