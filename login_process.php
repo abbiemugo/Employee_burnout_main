@@ -13,7 +13,7 @@ if (!csrf_verify($_POST['csrf'] ?? null)) {
     redirect('login.php');
 }
 
-$email = trim((string) ($_POST['email'] ?? ''));
+$email = strtolower(trim((string) ($_POST['email'] ?? '')));
 $password = (string) ($_POST['password'] ?? '');
 $role = (string) ($_POST['role'] ?? '');
 

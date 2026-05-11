@@ -29,6 +29,15 @@ unset($_SESSION['login_error']);
             </div>
         </div>
 
+        <?php
+        $notice = $_SESSION['login_notice'] ?? '';
+        unset($_SESSION['login_notice']);
+        ?>
+
+        <?php if ($notice !== ''): ?>
+            <div class="alert alert-ok" role="status"><?= h($notice) ?></div>
+        <?php endif; ?>
+
         <?php if ($err !== ''): ?>
             <div class="alert alert-error" role="alert"><?= h($err) ?></div>
         <?php endif; ?>
@@ -53,7 +62,11 @@ unset($_SESSION['login_error']);
         </form>
 
         <p class="fine-print">
-            Every employee matters</a> 
+            Forgot your password? <a href="forgot_password.php">Reset it</a>
+        </p>
+
+        <p class="fine-print">
+            New here? <a href="signup.php">Create an account</a>
         </p>
     </div>
 </body>
